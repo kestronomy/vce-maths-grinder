@@ -1,12 +1,12 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #1650c6;
+  --foreground: #1ca9a9;
 }
 
-@theme inline {
-  --color-background: var(--background);
+:root {
+  --color-background: linear-gradient(to right, #37ffff, #1843d2);;
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
@@ -14,13 +14,17 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #ffffff;
+    --foreground: #000000;
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background:
+    url('data:image/svg+xml;utf8,<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg"><text x="30" y="70" font-size="72" fill="%23ffffff" opacity="0.18" font-family="Cambria, STIX Two Math, serif" transform="rotate(-15 30 70)">∫</text><text x="160" y="60" font-size="72" fill="%23ffffff" opacity="0.15" font-family="Cambria, STIX Two Math, serif" transform="rotate(18 160 60)">∑</text><text x="60" y="220" font-size="56" fill="%23ffffff" opacity="0.13" font-family="Cambria, STIX Two Math, serif" transform="rotate(-12 60 220)">dx</text><text x="200" y="200" font-size="72" fill="%23ffffff" opacity="0.12" font-family="Cambria, STIX Two Math, serif" transform="rotate(25 200 200)">∫</text><text x="120" y="180" font-size="56" fill="%23ffffff" opacity="0.10" font-family="Cambria, STIX Two Math, serif" transform="rotate(-30 120 180)">dx</text><text x="40" y="140" font-size="72" fill="%23ffffff" opacity="0.14" font-family="Cambria, STIX Two Math, serif" transform="rotate(10 40 140)">∑</text></svg>'),
+    linear-gradient(to right, #229db3, #0f1cd3, #7e13c5);
+  background-repeat: repeat;
+  background-size: 240px 240px, auto;
+  color: var(--background);
+  font-family: 'Comfortaa', Arial, Helvetica, sans-serif;
 }
